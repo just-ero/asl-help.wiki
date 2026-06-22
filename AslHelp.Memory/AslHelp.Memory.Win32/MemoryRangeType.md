@@ -17,9 +17,9 @@ For further information see: <i>[ MEMORY_BASIC_INFORMATION structure (winnt.h) ]
 
 ## Fields
 
-| Name | Type | Summary |
+| Name | Value | Summary |
 | --- | --- | --- |
-| [Image](MemoryRangeType.Image) | [MemoryRangeType](MemoryRangeType) | Indicates that the memory pages within the region are mapped into the view of an image section. |
-| [Mapped](MemoryRangeType.Mapped) | [MemoryRangeType](MemoryRangeType) | Indicates that the memory pages within the region are mapped into the view of a section. |
-| [Private](MemoryRangeType.Private) | [MemoryRangeType](MemoryRangeType) | Indicates that the memory pages within the region are private. |
+| [Image](MemoryRangeType.Image) | `16777216` | Indicates that the memory pages within the region are mapped into the view of an image section. |
+| [Mapped](MemoryRangeType.Mapped) | `262144` | Indicates that the memory pages within the region are mapped into the view of a section. |
+| [Private](MemoryRangeType.Private) | `131072` | Indicates that the memory pages within the region are private. |
 

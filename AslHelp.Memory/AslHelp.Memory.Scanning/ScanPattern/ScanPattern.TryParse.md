@@ -1,6 +1,6 @@
 [Home](Home) › [API Reference](Documentation) › [AslHelp.Memory.Scanning](AslHelp.Memory.Scanning) › [ScanPattern](ScanPattern) › TryParse
 
-# ScanPattern.TryParse <sup><a href="https://github.com/ero-qt/asl-help/blob/dev/src/memory/AslHelp.Memory/Scanning/ScanPattern.cs#L89" title="Go to source: ScanPattern.cs">≣↗︎</a></sup>
+# ScanPattern.TryParse <sup><a href="https://github.com/ero-qt/asl-help/blob/dev/src/memory/AslHelp.Memory/Scanning/ScanPattern.cs#L91" title="Go to source: ScanPattern.cs">≣↗︎</a></sup>
 
 Attempts to parse an array-of-bytes signature (e.g. `"48 8B ?? 05"`).
 

@@ -13,13 +13,13 @@ public enum LogLevel
 
 ## Fields
 
-| Name | Type | Summary |
+| Name | Value | Summary |
 | --- | --- | --- |
-| [Critical](LogLevel.Critical) | [LogLevel](LogLevel) | A failure that requires immediate attention. |
-| [Debug](LogLevel.Debug) | [LogLevel](LogLevel) | Detail useful while debugging. |
-| [Error](LogLevel.Error) | [LogLevel](LogLevel) | A failure in the current operation. |
-| [Information](LogLevel.Information) | [LogLevel](LogLevel) | The normal flow of the application. |
-| [Off](LogLevel.Off) | [LogLevel](LogLevel) | Disables logging; no event at this level is emitted. |
-| [Trace](LogLevel.Trace) | [LogLevel](LogLevel) | The most verbose level, for fine-grained diagnostic detail. |
-| [Warning](LogLevel.Warning) | [LogLevel](LogLevel) | An abnormal or unexpected event that does not stop the application. |
+| [Critical](LogLevel.Critical) | `5` | A failure that requires immediate attention. |
+| [Debug](LogLevel.Debug) | `1` | Detail useful while debugging. |
+| [Error](LogLevel.Error) | `4` | A failure in the current operation. |
+| [Information](LogLevel.Information) | `2` | The normal flow of the application. |
+| [Off](LogLevel.Off) | `6` | Disables logging; no event at this level is emitted. |
+| [Trace](LogLevel.Trace) | `0` | The most verbose level, for fine-grained diagnostic detail. |
+| [Warning](LogLevel.Warning) | `3` | An abnormal or unexpected event that does not stop the application. |
 

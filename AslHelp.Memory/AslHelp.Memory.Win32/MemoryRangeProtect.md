@@ -17,17 +17,17 @@ For further information see: <i>[ Memory Protection Constants ](https://docs.mic
 
 ## Fields
 
-| Name | Type | Summary |
+| Name | Value | Summary |
 | --- | --- | --- |
-| [Execute](MemoryRangeProtect.Execute) | [MemoryRangeProtect](MemoryRangeProtect) | Enables execute access to the committed region of pages. |
-| [ExecuteRead](MemoryRangeProtect.ExecuteRead) | [MemoryRangeProtect](MemoryRangeProtect) | Enables execute or read-only access to the committed region of pages. |
-| [ExecuteReadWrite](MemoryRangeProtect.ExecuteReadWrite) | [MemoryRangeProtect](MemoryRangeProtect) | Enables execute, read-only, or read/write access to the committed region of pages. |
-| [ExecuteWriteCopy](MemoryRangeProtect.ExecuteWriteCopy) | [MemoryRangeProtect](MemoryRangeProtect) | Enables execute, read-only, or copy-on-write access to a mapped view of a file mapping object. |
-| [Guard](MemoryRangeProtect.Guard) | [MemoryRangeProtect](MemoryRangeProtect) | Pages in the region become guard pages. |
-| [NoAccess](MemoryRangeProtect.NoAccess) | [MemoryRangeProtect](MemoryRangeProtect) | Disables all access to the committed region of pages. |
-| [NoCache](MemoryRangeProtect.NoCache) | [MemoryRangeProtect](MemoryRangeProtect) | Sets all pages to be non-cachable. |
-| [ReadOnly](MemoryRangeProtect.ReadOnly) | [MemoryRangeProtect](MemoryRangeProtect) | Enables read-only access to the committed region of pages. |
-| [ReadWrite](MemoryRangeProtect.ReadWrite) | [MemoryRangeProtect](MemoryRangeProtect) | Enables read-only or read/write access to the committed region of pages. |
-| [WriteCombine](MemoryRangeProtect.WriteCombine) | [MemoryRangeProtect](MemoryRangeProtect) | Sets all pages to be write-combined. |
-| [WriteCopy](MemoryRangeProtect.WriteCopy) | [MemoryRangeProtect](MemoryRangeProtect) | Enables read-only or copy-on-write access to a mapped view of a file mapping object. |
+| [Execute](MemoryRangeProtect.Execute) | `16` | Enables execute access to the committed region of pages. |
+| [ExecuteRead](MemoryRangeProtect.ExecuteRead) | `32` | Enables execute or read-only access to the committed region of pages. |
+| [ExecuteReadWrite](MemoryRangeProtect.ExecuteReadWrite) | `64` | Enables execute, read-only, or read/write access to the committed region of pages. |
+| [ExecuteWriteCopy](MemoryRangeProtect.ExecuteWriteCopy) | `128` | Enables execute, read-only, or copy-on-write access to a mapped view of a file mapping object. |
+| [Guard](MemoryRangeProtect.Guard) | `256` | Pages in the region become guard pages. |
+| [NoAccess](MemoryRangeProtect.NoAccess) | `1` | Disables all access to the committed region of pages. |
+| [NoCache](MemoryRangeProtect.NoCache) | `512` | Sets all pages to be non-cachable. |
+| [ReadOnly](MemoryRangeProtect.ReadOnly) | `2` | Enables read-only access to the committed region of pages. |
+| [ReadWrite](MemoryRangeProtect.ReadWrite) | `4` | Enables read-only or read/write access to the committed region of pages. |
+| [WriteCombine](MemoryRangeProtect.WriteCombine) | `1024` | Sets all pages to be write-combined. |
+| [WriteCopy](MemoryRangeProtect.WriteCopy) | `8` | Enables read-only or copy-on-write access to a mapped view of a file mapping object. |
 
