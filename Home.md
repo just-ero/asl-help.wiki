@@ -18,4 +18,9 @@ Welcome to the AslHelp wiki.
 - [AslHelp.LiveSplit.Asl.Attach](AslHelp.LiveSplit.Asl.Attach)
 - [AslHelp.LiveSplit.Settings](AslHelp.LiveSplit.Settings)
 
+### AslHelp.Memory
+
+- [AslHelp.Memory.Scanning](AslHelp.Memory.Scanning)
+- [AslHelp.Memory.Win32](AslHelp.Memory.Win32)
+
 </auto-generated>

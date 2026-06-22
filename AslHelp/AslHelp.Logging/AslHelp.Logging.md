@@ -9,7 +9,7 @@
 | [FileSink](FileSink) | A sink that writes formatted events to a file on a background thread, trimming the oldest lines once the file grows past `maximumLines`. |
 | [LogFormatterExtensions](LogFormatterExtensions) | Provides the built-in [LogFormatter](LogFormatter). |
 | [Logger](Logger) | Routes log events to a set of [Sinks](Logger.Sinks) and tracks per-call-context scope nesting for indentation. |
-| [LoggerExtensions](LoggerExtensions) | Provides level-specific logging convenience methods for [Logger](Logger). |
+| [LoggerExtensions](LoggerExtensions) | Provides extension members for [Logger](Logger). |
 | [OdsSink](OdsSink) | A sink that writes formatted events to Trace (e.g. the debugger's output window via `OutputDebugString`). |
 
 ## Structs

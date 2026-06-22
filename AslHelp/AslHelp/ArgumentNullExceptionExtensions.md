@@ -5,7 +5,7 @@
 > **Assembly:** AslHelp  
 > **Namespace:** [AslHelp](AslHelp)
 
-Polyfills the ArgumentNullException throw and null-check helpers for netstandard2.0.
+Provides extension members for ArgumentNullException.
 
 ```csharp
 [ExcludeFromCodeCoverage]

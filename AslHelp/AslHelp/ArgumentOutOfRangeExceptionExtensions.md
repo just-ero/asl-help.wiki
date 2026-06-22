@@ -5,7 +5,7 @@
 > **Assembly:** AslHelp  
 > **Namespace:** [AslHelp](AslHelp)
 
-Polyfills the ArgumentOutOfRangeException throw and range-check helpers for netstandard2.0.
+Provides extension members for ArgumentOutOfRangeException.
 
 ```csharp
 [ExcludeFromCodeCoverage]

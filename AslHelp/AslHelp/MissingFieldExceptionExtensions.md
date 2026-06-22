@@ -5,7 +5,7 @@
 > **Assembly:** AslHelp  
 > **Namespace:** [AslHelp](AslHelp)
 
-Polyfills the MissingFieldException throw helper for netstandard2.0.
+Provides extension members for MissingFieldException.
 
 ```csharp
 [ExcludeFromCodeCoverage]

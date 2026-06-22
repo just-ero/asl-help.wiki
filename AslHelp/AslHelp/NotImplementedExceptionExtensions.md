@@ -5,7 +5,7 @@
 > **Assembly:** AslHelp  
 > **Namespace:** [AslHelp](AslHelp)
 
-Polyfills the NotImplementedException throw helpers for netstandard2.0.
+Provides extension members for NotImplementedException.
 
 ```csharp
 [ExcludeFromCodeCoverage]

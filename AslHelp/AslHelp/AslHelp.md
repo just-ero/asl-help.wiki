@@ -6,21 +6,22 @@
 
 | Name | Summary |
 | --- | --- |
-| [ArgumentExceptionExtensions](ArgumentExceptionExtensions) | Polyfills the ArgumentException throw helper for netstandard2.0. |
-| [ArgumentNullExceptionExtensions](ArgumentNullExceptionExtensions) | Polyfills the ArgumentNullException throw and null-check helpers for netstandard2.0. |
-| [ArgumentOutOfRangeExceptionExtensions](ArgumentOutOfRangeExceptionExtensions) | Polyfills the ArgumentOutOfRangeException throw and range-check helpers for netstandard2.0. |
-| [DllNotFoundExceptionExtensions](DllNotFoundExceptionExtensions) | Polyfills the DllNotFoundException throw helper for netstandard2.0. |
-| [EndOfStreamExceptionExtensions](EndOfStreamExceptionExtensions) | Polyfills the EndOfStreamException throw helper for netstandard2.0. |
+| [ArgumentExceptionExtensions](ArgumentExceptionExtensions) | Provides extension members for ArgumentException. |
+| [ArgumentNullExceptionExtensions](ArgumentNullExceptionExtensions) | Provides extension members for ArgumentNullException. |
+| [ArgumentOutOfRangeExceptionExtensions](ArgumentOutOfRangeExceptionExtensions) | Provides extension members for ArgumentOutOfRangeException. |
+| [ArrayPoolExtensions](ArrayPoolExtensions) | Provides extension members for ArrayPool&lt;T&gt;. |
+| [DllNotFoundExceptionExtensions](DllNotFoundExceptionExtensions) | Provides extension members for DllNotFoundException. |
+| [EndOfStreamExceptionExtensions](EndOfStreamExceptionExtensions) | Provides extension members for EndOfStreamException. |
 | [ExceptionError](ExceptionError) | A [ResultError](ResultError) that wraps a caught Exception. |
-| [FormatExceptionExtensions](FormatExceptionExtensions) | Polyfills the FormatException throw helper for netstandard2.0. |
-| [InvalidOperationExceptionExtensions](InvalidOperationExceptionExtensions) | Polyfills the InvalidOperationException throw helpers for netstandard2.0. |
-| [KeyNotFoundExceptionExtensions](KeyNotFoundExceptionExtensions) | Polyfills the KeyNotFoundException throw helper for netstandard2.0. |
-| [MissingFieldExceptionExtensions](MissingFieldExceptionExtensions) | Polyfills the MissingFieldException throw helper for netstandard2.0. |
-| [NotImplementedExceptionExtensions](NotImplementedExceptionExtensions) | Polyfills the NotImplementedException throw helpers for netstandard2.0. |
-| [ObjectDisposedExceptionExtensions](ObjectDisposedExceptionExtensions) | Polyfills the ObjectDisposedException throw and disposed-check helpers for netstandard2.0. |
+| [FormatExceptionExtensions](FormatExceptionExtensions) | Provides extension members for FormatException. |
+| [InvalidOperationExceptionExtensions](InvalidOperationExceptionExtensions) | Provides extension members for InvalidOperationException. |
+| [KeyNotFoundExceptionExtensions](KeyNotFoundExceptionExtensions) | Provides extension members for KeyNotFoundException. |
+| [MissingFieldExceptionExtensions](MissingFieldExceptionExtensions) | Provides extension members for MissingFieldException. |
+| [NotImplementedExceptionExtensions](NotImplementedExceptionExtensions) | Provides extension members for NotImplementedException. |
+| [ObjectDisposedExceptionExtensions](ObjectDisposedExceptionExtensions) | Provides extension members for ObjectDisposedException. |
 | [ResultError](ResultError) | A failure described by a [Message](ResultError.Message). |
 | [ResultExtensions](ResultExtensions) | Railway-oriented combinators and extractors for [Result](Result) and [Result&lt;TValue&gt;](Result-1). |
-| [Win32ExceptionExtensions](Win32ExceptionExtensions) | Polyfills the Win32Exception throw helpers for netstandard2.0. |
+| [Win32ExceptionExtensions](Win32ExceptionExtensions) | Provides extension members for Win32Exception. |
 
 ## Structs
 

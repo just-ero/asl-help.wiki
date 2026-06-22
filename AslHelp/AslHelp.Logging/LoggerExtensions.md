@@ -5,7 +5,7 @@
 > **Assembly:** AslHelp  
 > **Namespace:** [AslHelp.Logging](AslHelp.Logging)
 
-Provides level-specific logging convenience methods for [Logger](Logger).
+Provides extension members for [Logger](Logger).
 
 ```csharp
 public static class LoggerExtensions

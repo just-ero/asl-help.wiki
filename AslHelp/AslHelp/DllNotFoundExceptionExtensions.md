@@ -5,7 +5,7 @@
 > **Assembly:** AslHelp  
 > **Namespace:** [AslHelp](AslHelp)
 
-Polyfills the DllNotFoundException throw helper for netstandard2.0.
+Provides extension members for DllNotFoundException.
 
 ```csharp
 [ExcludeFromCodeCoverage]

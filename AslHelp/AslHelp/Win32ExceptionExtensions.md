@@ -5,7 +5,7 @@
 > **Assembly:** AslHelp  
 > **Namespace:** [AslHelp](AslHelp)
 
-Polyfills the Win32Exception throw helpers for netstandard2.0.
+Provides extension members for Win32Exception.
 
 ```csharp
 [ExcludeFromCodeCoverage]

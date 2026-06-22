@@ -5,7 +5,7 @@
 > **Assembly:** AslHelp  
 > **Namespace:** [AslHelp](AslHelp)
 
-Polyfills the InvalidOperationException throw helpers for netstandard2.0.
+Provides extension members for InvalidOperationException.
 
 ```csharp
 [ExcludeFromCodeCoverage]

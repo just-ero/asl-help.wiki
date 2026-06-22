@@ -6,7 +6,7 @@
 
 | Name | Summary |
 | --- | --- |
-| [ReflectionExtensions](ReflectionExtensions) | Reflection helpers for reading and writing fields by name, including non-public ones. |
+| [ReflectionExtensions](ReflectionExtensions) | Provides extension members for object. |
 | [UnsafeAccessor](UnsafeAccessor) | Builds compiled field accessors via IL, trading the one-time emit cost for fast repeated access to a field (including non-public ones). |
 
 ## Delegates

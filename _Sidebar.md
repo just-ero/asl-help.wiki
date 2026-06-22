@@ -12,6 +12,7 @@
     - [ArgumentExceptionExtensions](ArgumentExceptionExtensions)
     - [ArgumentNullExceptionExtensions](ArgumentNullExceptionExtensions)
     - [ArgumentOutOfRangeExceptionExtensions](ArgumentOutOfRangeExceptionExtensions)
+    - [ArrayPoolExtensions](ArrayPoolExtensions)
     - [DllNotFoundExceptionExtensions](DllNotFoundExceptionExtensions)
     - [EndOfStreamExceptionExtensions](EndOfStreamExceptionExtensions)
     - [ExceptionError](ExceptionError)
@@ -54,6 +55,14 @@
     - [ScriptContext](ScriptContext)
   - [AslHelp.LiveSplit.Settings](AslHelp.LiveSplit.Settings)
     - [SettingsBuilder](SettingsBuilder)
+- **AslHelp.Memory**
+  - [AslHelp.Memory.Scanning](AslHelp.Memory.Scanning)
+    - [ScanPattern](ScanPattern)
+  - [AslHelp.Memory.Win32](AslHelp.Memory.Win32)
+    - [MemoryRangeProtect](MemoryRangeProtect)
+    - [MemoryRangeState](MemoryRangeState)
+    - [MemoryRangeType](MemoryRangeType)
+    - [ProcessAccess](ProcessAccess)
 
 </details>
 

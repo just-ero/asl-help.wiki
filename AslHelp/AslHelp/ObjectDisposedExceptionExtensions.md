@@ -5,7 +5,7 @@
 > **Assembly:** AslHelp  
 > **Namespace:** [AslHelp](AslHelp)
 
-Polyfills the ObjectDisposedException throw and disposed-check helpers for netstandard2.0.
+Provides extension members for ObjectDisposedException.
 
 ```csharp
 [ExcludeFromCodeCoverage]
